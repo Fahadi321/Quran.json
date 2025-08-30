@@ -1,0 +1,18 @@
+<script>
+const quranData = [
+  {
+    "number": 1,
+    "name_ar": "الفاتحة",
+    "name_en": "Al-Fatiha",
+    "ayahs": [
+      {
+        "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+        "translations": {
+          "qari1": {"urdu":"اللہ کے نام سے جو بڑا مہربان نہایت رحم کرنے والا ہے","english":"In the name of Allah, the Most Gracious, the Most Merciful"},
+          "qari2": {"urdu":"Urdu by Qari2","english":"English by Qari2"}
+        }
+      }
+    ]
+  }
+];
+</script>
